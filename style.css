@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  touch-action: none;
+}
+
+.game-container {
+  margin-top: 20px;
+}
+
+canvas {
+  background: black;
+  border: 3px solid lime;
+  box-shadow: 0 0 20px lime;
+  display: block;
+  margin: 20px auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🎮 Buttons */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: lime;
+  cursor: pointer;
+}
+
+/* 💀 GAME OVER SCREEN */
+#gameOverScreen {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.92);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  z-index: 9999;
+}
+.hidden {
+  display: none !important;
+}
+
+/* 🔴 Game Over button */
+#gameOverScreen button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
